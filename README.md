@@ -1,6 +1,6 @@
 # CS2 spawns
 
-Competitive and extra spawn positions for seven Counter-Strike 2 maps, with diagrams, console commands, JSON and CSV.
+Competitive and extra spawn positions for 13 Counter-Strike 2 maps, with diagrams, console commands, JSON and CSV.
 
 ![Mirage numbered T and CT spawns](maps/mirage.svg)
 
@@ -375,6 +375,320 @@ Commands marked `entity-origin-unsettled` start at the entity origin: the player
 | CT extra 11 | `setpos -1600.283203 954.819336 1614.03125` | `setpos -1600.283203 954.819336 1614.03125; setang 0 270 0` | 1 | Yes | Measured feet |
 
 </details>
+
+### Cobblestone
+
+[Cobblestone spawns with copyable setpos commands](https://setpos.gg/cobblestone/spawns) · CSV: [all](csv/cobblestone.csv), [competitive](csv/competitive/cobblestone.csv), [extras](csv/non-competitive/cobblestone.csv)
+
+![Cobblestone numbered T and CT spawns](maps/cobblestone.svg)
+
+10 competitive positions.
+
+| Spawn | setpos | setpos + setang | Page |
+| --- | --- | --- | --- |
+| T spawn 1 | `setpos -899.860107 2342.003662 -124.982971` | `setpos -899.860107 2342.003662 -124.982971; setang 0 194.348434 0` | — |
+| T spawn 2 | `setpos -884 2280 -126.16571` | `setpos -884 2280 -126.16571; setang 0 194.348434 0` | — |
+| T spawn 3 | `setpos -868.139648 2217.996094 -126.718628` | `setpos -868.139648 2217.996094 -126.718628; setang 0 194.348434 0` | — |
+| T spawn 4 | `setpos -806.854736 2365.793945 -123.611938` | `setpos -806.854736 2365.793945 -123.611938; setang 0 194.348434 0` | — |
+| T spawn 5 | `setpos -790.994507 2303.790771 -124.239807` | `setpos -790.994507 2303.790771 -124.239807; setang 0 194.348434 0` | — |
+| CT spawn 1 | `setpos -2368 -1440 0.105387` | `setpos -2368 -1440 0.105387; setang 0 90 0` | — |
+| CT spawn 2 | `setpos -2320 -1392 0.031247` | `setpos -2320 -1392 0.031247; setang 0 90 0` | — |
+| CT spawn 3 | `setpos -2256 -1520 0.031251` | `setpos -2256 -1520 0.031251; setang 0 90 0` | — |
+| CT spawn 4 | `setpos -2192 -1392 0.031251` | `setpos -2192 -1392 0.031251; setang 0 90 0` | — |
+| CT spawn 5 | `setpos -2144 -1440 0.011176` | `setpos -2144 -1440 0.011176; setang 0 90 0` | — |
+
+<details>
+<summary>30 non-competitive positions</summary>
+
+| Spawn | setpos | setpos + setang | Priority | Enabled | Height |
+| --- | --- | --- | ---: | --- | --- |
+| T extra 1 | `setpos -677 669 38` | `setpos -677 669 38; setang 0 275 0` | 0 | No (2v2 group) | Entity origin; drops to floor |
+| T extra 2 | `setpos -594 670 38` | `setpos -594 670 38; setang 0 270 0` | 0 | No (2v2 group) | Entity origin; drops to floor |
+| T extra 3 | `setpos -676.698975 730 38` | `setpos -676.698975 730 38; setang 0 285 0` | 0 | No (2v2 group) | Entity origin; drops to floor |
+| T extra 4 | `setpos -593.698975 731 38` | `setpos -593.698975 731 38; setang 0 265 0` | 0 | No (2v2 group) | Entity origin; drops to floor |
+| T extra 5 | `setpos -775.134216 2241.786865 -112` | `setpos -775.134216 2241.786865 -112; setang 0 194.348434 0` | 1 | Yes | Entity origin; drops to floor |
+| T extra 6 | `setpos -682.128784 2265.577148 -112` | `setpos -682.128784 2265.577148 -112; setang 0 194.348434 0` | 1 | Yes | Entity origin; drops to floor |
+| T extra 7 | `setpos -589.123291 2289.367676 -112` | `setpos -589.123291 2289.367676 -112; setang 0 194.348434 0` | 1 | Yes | Entity origin; drops to floor |
+| T extra 8 | `setpos -697.989014 2327.581055 -112` | `setpos -697.989014 2327.581055 -112; setang 0 194.348434 0` | 1 | Yes | Entity origin; drops to floor |
+| T extra 9 | `setpos -604.983582 2351.371338 -112` | `setpos -604.983582 2351.371338 -112; setang 0 194.348434 0` | 1 | Yes | Entity origin; drops to floor |
+| T extra 10 | `setpos -713.849304 2389.584473 -112` | `setpos -713.849304 2389.584473 -112; setang 0 194.348434 0` | 1 | Yes | Entity origin; drops to floor |
+| T extra 11 | `setpos -915.720459 2404.007324 -112` | `setpos -915.720459 2404.007324 -112; setang 0 194.348434 0` | 1 | Yes | Entity origin; drops to floor |
+| T extra 12 | `setpos -620.843872 2413.374756 -112` | `setpos -620.843872 2413.374756 -112; setang 0 194.348434 0` | 1 | Yes | Entity origin; drops to floor |
+| T extra 13 | `setpos -822.715088 2427.797607 -112` | `setpos -822.715088 2427.797607 -112; setang 0 194.348434 0` | 1 | Yes | Entity origin; drops to floor |
+| T extra 14 | `setpos -729.709656 2451.588135 -112` | `setpos -729.709656 2451.588135 -112; setang 0 194.348434 0` | 1 | Yes | Entity origin; drops to floor |
+| T extra 15 | `setpos -636.704224 2475.378418 -112` | `setpos -636.704224 2475.378418 -112; setang 0 194.348434 0` | 1 | Yes | Entity origin; drops to floor |
+| CT extra 1 | `setpos -2368 -1536 16` | `setpos -2368 -1536 16; setang 0 90 0` | 1 | Yes | Entity origin; drops to floor |
+| CT extra 2 | `setpos -2368 -1632 16` | `setpos -2368 -1632 16; setang 0 90 0` | 1 | Yes | Entity origin; drops to floor |
+| CT extra 3 | `setpos -2320 -1488 16` | `setpos -2320 -1488 16; setang 0 90 0` | 1 | Yes | Entity origin; drops to floor |
+| CT extra 4 | `setpos -2320 -1584 16` | `setpos -2320 -1584 16; setang 0 90 0` | 1 | Yes | Entity origin; drops to floor |
+| CT extra 5 | `setpos -2256 -1424 16` | `setpos -2256 -1424 16; setang 0 90 0` | 1 | Yes | Entity origin; drops to floor |
+| CT extra 6 | `setpos -2256 -1616 16` | `setpos -2256 -1616 16; setang 0 90 0` | 1 | Yes | Entity origin; drops to floor |
+| CT extra 7 | `setpos -2256 -1696 16` | `setpos -2256 -1696 16; setang 0 90 0` | 1 | Yes | Entity origin; drops to floor |
+| CT extra 8 | `setpos -2192 -1488 16` | `setpos -2192 -1488 16; setang 0 90 0` | 1 | Yes | Entity origin; drops to floor |
+| CT extra 9 | `setpos -2192 -1584 16` | `setpos -2192 -1584 16; setang 0 90 0` | 1 | Yes | Entity origin; drops to floor |
+| CT extra 10 | `setpos -2144 -1536 16` | `setpos -2144 -1536 16; setang 0 90 0` | 1 | Yes | Entity origin; drops to floor |
+| CT extra 11 | `setpos -2144 -1632 16` | `setpos -2144 -1632 16; setang 0 90 0` | 1 | Yes | Entity origin; drops to floor |
+| CT extra 12 | `setpos -1389 -1139.000122 -18` | `setpos -1389 -1139.000122 -18; setang 0 0 0` | 0 | No (2v2 group) | Entity origin; drops to floor |
+| CT extra 13 | `setpos -1389 -1202.999878 -18` | `setpos -1389 -1202.999878 -18; setang 0 20.000078 0` | 0 | No (2v2 group) | Entity origin; drops to floor |
+| CT extra 14 | `setpos -1325 -1139 -18` | `setpos -1325 -1139 -18; setang 0 15.000073 0` | 0 | No (2v2 group) | Entity origin; drops to floor |
+| CT extra 15 | `setpos -1325 -1203.000122 -18` | `setpos -1325 -1203.000122 -18; setang 0 0 0` | 0 | No (2v2 group) | Entity origin; drops to floor |
+
+</details>
+
+### Overpass
+
+CSV: [all](csv/overpass.csv), [competitive](csv/competitive/overpass.csv), [extras](csv/non-competitive/overpass.csv)
+
+![Overpass numbered T and CT spawns](maps/overpass.svg)
+
+16 competitive positions.
+
+| Spawn | setpos | setpos + setang | Page |
+| --- | --- | --- | --- |
+| T spawn 1 | `setpos -1510.397949 -3053.881836 281.103088` | `setpos -1510.397949 -3053.881836 281.103088; setang 0 45 0` | — |
+| T spawn 2 | `setpos -1499 -3126 276.903015` | `setpos -1499 -3126 276.903015; setang 0 45 0` | — |
+| T spawn 3 | `setpos -1463 -3190 280.149689` | `setpos -1463 -3190 280.149689; setang 0 45 0` | — |
+| T spawn 4 | `setpos -1448 -3076 265.162628` | `setpos -1448 -3076 265.162628; setang 0 45 0` | — |
+| T spawn 5 | `setpos -1422.387085 -3129.729248 268.425049` | `setpos -1422.387085 -3129.729248 268.425049; setang 0 45 0` | — |
+| T spawn 6 | `setpos -1395 -3190 272.240601` | `setpos -1395 -3190 272.240601; setang 0 45 0` | — |
+| T spawn 7 | `setpos -1391 -3262 280.138031` | `setpos -1391 -3262 280.138031; setang 0 45 0` | — |
+| T spawn 8 | `setpos -1363 -3122 260.62027` | `setpos -1363 -3122 260.62027; setang 0 45 0` | — |
+| T spawn 9 | `setpos -1331 -3190 264.797363` | `setpos -1331 -3190 264.797363; setang 0 45 0` | — |
+| T spawn 10 | `setpos -1327 -3262 272.694977` | `setpos -1327 -3262 272.694977; setang 0 45 0` | — |
+| T spawn 11 | `setpos -1271 -3262 266.182617` | `setpos -1271 -3262 266.182617; setang 0 45 0` | — |
+| CT spawn 1 | `setpos -2343 797 476.031281` | `setpos -2343 797 476.031281; setang 0 159.999939 0` | — |
+| CT spawn 2 | `setpos -2275 842 476.031281` | `setpos -2275 842 476.031281; setang 0 116.999962 0` | — |
+| CT spawn 3 | `setpos -2273 770 476.031281` | `setpos -2273 770 476.031281; setang 0 159.999939 0` | — |
+| CT spawn 4 | `setpos -2199 740 476.031281` | `setpos -2199 740 476.031281; setang 0 159.999939 0` | — |
+| CT spawn 5 | `setpos -2190 817 476.031281` | `setpos -2190 817 476.031281; setang 0 135 0` | — |
+
+<details>
+<summary>28 non-competitive positions</summary>
+
+| Spawn | setpos | setpos + setang | Priority | Enabled | Height |
+| --- | --- | --- | ---: | --- | --- |
+| T extra 1 | `setpos -1620 -3176 306` | `setpos -1620 -3176 306; setang 0 45 0` | 1 | Yes | Entity origin; drops to floor |
+| T extra 2 | `setpos -1571 -3127 306` | `setpos -1571 -3127 306; setang 0 45 0` | 1 | Yes | Entity origin; drops to floor |
+| T extra 3 | `setpos -1533 -3183 290.342194` | `setpos -1533 -3183 290.342194; setang 0 45 0` | 1 | Yes | Entity origin; drops to floor |
+| T extra 4 | `setpos -1531 -3252 298.164337` | `setpos -1531 -3252 298.164337; setang 0 45 0` | 1 | Yes | Entity origin; drops to floor |
+| T extra 5 | `setpos -1459 -3262 297.51297` | `setpos -1459 -3262 297.51297; setang 0 45 0` | 1 | Yes | Entity origin; drops to floor |
+| T extra 6 | `setpos -1453 -3335 297.951538` | `setpos -1453 -3335 297.951538; setang 0 45 0` | 1 | Yes | Entity origin; drops to floor |
+| T extra 7 | `setpos -1387 -3342 292` | `setpos -1387 -3342 292; setang 0 45 0` | 1 | Yes | Entity origin; drops to floor |
+| T extra 8 | `setpos -1385 -3401 298.958527` | `setpos -1385 -3401 298.958527; setang 0 45 0` | 1 | Yes | Entity origin; drops to floor |
+| T extra 9 | `setpos -1311 -3334 283.747467` | `setpos -1311 -3334 283.747467; setang 0 45 0` | 1 | Yes | Entity origin; drops to floor |
+| T extra 10 | `setpos -824.127991 -2571.149902 177.130997` | `setpos -824.127991 -2571.149902 177.130997; setang 0 45 0` | 0 | No (2v2 group) | Entity origin; drops to floor |
+| T extra 11 | `setpos -781.208008 -2614.48999 177.130997` | `setpos -781.208008 -2614.48999 177.130997; setang 0 45 0` | 0 | No (2v2 group) | Entity origin; drops to floor |
+| T extra 12 | `setpos -766.14801 -2511.75 177.130997` | `setpos -766.14801 -2511.75 177.130997; setang 0 45 0` | 0 | No (2v2 group) | Entity origin; drops to floor |
+| T extra 13 | `setpos -723.228027 -2555.100098 177.130997` | `setpos -723.228027 -2555.100098 177.130997; setang 0 45 0` | 0 | No (2v2 group) | Entity origin; drops to floor |
+| CT extra 1 | `setpos -2404 652 496` | `setpos -2404 652 496; setang 0 216 0` | 1 | Yes | Entity origin; drops to floor |
+| CT extra 2 | `setpos -2418 824 496` | `setpos -2418 824 496; setang 0 135 0` | 1 | Yes | Entity origin; drops to floor |
+| CT extra 3 | `setpos -2371 726 496` | `setpos -2371 726 496; setang 0 206 0` | 1 | Yes | Entity origin; drops to floor |
+| CT extra 4 | `setpos -2359 875 496` | `setpos -2359 875 496; setang 0 122.999969 0` | 1 | Yes | Entity origin; drops to floor |
+| CT extra 5 | `setpos -2332 620 496` | `setpos -2332 620 496; setang 0 206 0` | 1 | Yes | Entity origin; drops to floor |
+| CT extra 6 | `setpos -2326 948 496` | `setpos -2326 948 496; setang 0 303 0` | 1 | Yes | Entity origin; drops to floor |
+| CT extra 7 | `setpos -2292 692 496` | `setpos -2292 692 496; setang 0 206 0` | 1 | Yes | Entity origin; drops to floor |
+| CT extra 8 | `setpos -2250 933 496` | `setpos -2250 933 496; setang 0 144.999969 0` | 1 | Yes | Entity origin; drops to floor |
+| CT extra 9 | `setpos -2164 900 496` | `setpos -2164 900 496; setang 0 159.999939 0` | 1 | Yes | Entity origin; drops to floor |
+| CT extra 10 | `setpos -2105 772 496` | `setpos -2105 772 496; setang 0 159.999939 0` | 1 | Yes | Entity origin; drops to floor |
+| CT extra 11 | `setpos -2084 862 496` | `setpos -2084 862 496; setang 0 159.999939 0` | 1 | Yes | Entity origin; drops to floor |
+| CT extra 12 | `setpos -1824.790039 765.195984 136` | `setpos -1824.790039 765.195984 136; setang 0 270 0` | 0 | No (2v2 group) | Entity origin; drops to floor |
+| CT extra 13 | `setpos -1824.790039 829.195984 136` | `setpos -1824.790039 829.195984 136; setang 0 270 0` | 0 | No (2v2 group) | Entity origin; drops to floor |
+| CT extra 14 | `setpos -1760.790039 765.195984 136` | `setpos -1760.790039 765.195984 136; setang 0 270 0` | 0 | No (2v2 group) | Entity origin; drops to floor |
+| CT extra 15 | `setpos -1760.790039 829.195984 136` | `setpos -1760.790039 829.195984 136; setang 0 270 0` | 0 | No (2v2 group) | Entity origin; drops to floor |
+
+</details>
+
+### Train
+
+CSV: [all](csv/train.csv), [competitive](csv/competitive/train.csv), [extras](csv/non-competitive/train.csv)
+
+![Train numbered T and CT spawns](maps/train.svg)
+
+14 competitive positions.
+
+| Spawn | setpos | setpos + setang | Page |
+| --- | --- | --- | --- |
+| T spawn 1 | `setpos -2033 1362.233154 -171.96875` | `setpos -2033 1362.233154 -171.96875; setang 0 355 0` | — |
+| T spawn 2 | `setpos -2000 1434.233154 -171.96875` | `setpos -2000 1434.233154 -171.96875; setang 0 332 0` | — |
+| T spawn 3 | `setpos -1955 1326 -171.96875` | `setpos -1955 1326 -171.96875; setang 0 4.00001 0` | — |
+| T spawn 4 | `setpos -1925 1394 -171.96875` | `setpos -1925 1394 -171.96875; setang 0 41.5 0` | — |
+| T spawn 5 | `setpos -1916 1456.233154 -171.96875` | `setpos -1916 1456.233154 -171.96875; setang 0 358 0` | — |
+| T spawn 6 | `setpos -1850 1256 -171.96875` | `setpos -1850 1256 -171.96875; setang 0 7 0` | — |
+| CT spawn 1 | `setpos 1342 -1431 -327.246643` | `setpos 1342 -1431 -327.246643; setang 0 113.999992 0` | — |
+| CT spawn 2 | `setpos 1378 -1244 -327.733521` | `setpos 1378 -1244 -327.733521; setang 0 112.499985 0` | — |
+| CT spawn 3 | `setpos 1456 -1328 -327.96875` | `setpos 1456 -1328 -327.96875; setang 0 113.999992 0` | — |
+| CT spawn 4 | `setpos 1462 -1226 -327.945557` | `setpos 1462 -1226 -327.945557; setang 0 97.499992 0` | — |
+| CT spawn 5 | `setpos 1496 -1424 -327.740234` | `setpos 1496 -1424 -327.740234; setang 0 124.999969 0` | — |
+| CT spawn 6 | `setpos 1542 -1336 -327.917725` | `setpos 1542 -1336 -327.917725; setang 0 127.499985 0` | — |
+| CT spawn 7 | `setpos 1552 -1232 -327.759521` | `setpos 1552 -1232 -327.759521; setang 0 112.499985 0` | — |
+| CT spawn 8 | `setpos 1600 -1440 -327.963867` | `setpos 1600 -1440 -327.963867; setang 0 114.000015 0` | — |
+
+<details>
+<summary>14 non-competitive positions</summary>
+
+| Spawn | setpos | setpos + setang | Priority | Enabled | Height |
+| --- | --- | --- | ---: | --- | --- |
+| T extra 1 | `setpos -1760.04248 1425.233154 -161.110001` | `setpos -1760.04248 1425.233154 -161.110001; setang 0 353 0` | 1 | Yes | Entity origin; drops to floor |
+| T extra 2 | `setpos -1844.04248 1422 -161.110001` | `setpos -1844.04248 1422 -161.110001; setang 0 348.5 0` | 1 | Yes | Entity origin; drops to floor |
+| T extra 3 | `setpos -1704 1358 -161.110001` | `setpos -1704 1358 -161.110001; setang 0 4.00001 0` | 1 | Yes | Entity origin; drops to floor |
+| T extra 4 | `setpos -1806 1358 -161.110001` | `setpos -1806 1358 -161.110001; setang 0 4.00001 0` | 1 | Yes | Entity origin; drops to floor |
+| T extra 5 | `setpos -1886.542603 1318.233154 -161.110001` | `setpos -1886.542603 1318.233154 -161.110001; setang 0 46 0` | 1 | Yes | Entity origin; drops to floor |
+| T extra 6 | `setpos -1758 1288 -161.110001` | `setpos -1758 1288 -161.110001; setang 0 14.500001 0` | 1 | Yes | Entity origin; drops to floor |
+| T extra 7 | `setpos -1784 1204 -161.110001` | `setpos -1784 1204 -161.110001; setang 0 5 0` | 1 | Yes | Entity origin; drops to floor |
+| T extra 8 | `setpos -1872 1210 -161.110001` | `setpos -1872 1210 -161.110001; setang 0 53.5 0` | 1 | Yes | Entity origin; drops to floor |
+| CT extra 1 | `setpos 1434 -1158 -306` | `setpos 1434 -1158 -306; setang 0 37.5 0` | 1 | Yes | Entity origin; drops to floor |
+| CT extra 2 | `setpos 1532 -1158 -306` | `setpos 1532 -1158 -306; setang 0 20 0` | 1 | Yes | Entity origin; drops to floor |
+| CT extra 3 | `setpos 1368 -1337 -306` | `setpos 1368 -1337 -306; setang 0 41 0` | 1 | Yes | Entity origin; drops to floor |
+| CT extra 4 | `setpos 1407 -1408 -306` | `setpos 1407 -1408 -306; setang 0 22.5 0` | 1 | Yes | Entity origin; drops to floor |
+| CT extra 5 | `setpos 1392 -1504 -306` | `setpos 1392 -1504 -306; setang 0 56 0` | 1 | Yes | Entity origin; drops to floor |
+| CT extra 6 | `setpos 1502 -1489 -306` | `setpos 1502 -1489 -306; setang 0 9 0` | 1 | Yes | Entity origin; drops to floor |
+
+</details>
+
+### Office
+
+CSV: [all](csv/office.csv), [competitive](csv/competitive/office.csv), [extras](csv/non-competitive/office.csv)
+
+![Office numbered T and CT spawns](maps/office.svg)
+
+20 competitive positions.
+
+| Spawn | setpos | setpos + setang | Page |
+| --- | --- | --- | --- |
+| T spawn 1 | `setpos 1453 496 -142` | `setpos 1453 496 -142; setang 0 132 0` | — |
+| T spawn 2 | `setpos 1507 536 -142` | `setpos 1507 536 -142; setang 0 202.000046 0` | — |
+| T spawn 3 | `setpos 1542 601 -142` | `setpos 1542 601 -142; setang 0 223.500031 0` | — |
+| T spawn 4 | `setpos 1507 662 -142` | `setpos 1507 662 -142; setang 0 273.000061 0` | — |
+| T spawn 5 | `setpos 1453 697 -142` | `setpos 1453 697 -142; setang 0 302.5 0` | — |
+| CT spawn 1 | `setpos -1288 -1497 -318` | `setpos -1288 -1497 -318; setang 0 27.499996 0` | — |
+| CT spawn 2 | `setpos -1264 -1576 -318` | `setpos -1264 -1576 -318; setang 0 54.999989 0` | — |
+| CT spawn 3 | `setpos -1261.882202 -1789.058838 -318` | `setpos -1261.882202 -1789.058838 -318; setang 0 9.999991 0` | — |
+| CT spawn 4 | `setpos -1222.991333 -1716.226929 -318` | `setpos -1222.991333 -1716.226929 -318; setang 0 342.5 0` | — |
+| CT spawn 5 | `setpos -1233.598022 -1873.911743 -318` | `setpos -1233.598022 -1873.911743 -318; setang 0 72.499977 0` | — |
+| CT spawn 6 | `setpos -1184 -1616 -318` | `setpos -1184 -1616 -318; setang 0 117.5 0` | — |
+| CT spawn 7 | `setpos -1148.745117 -1890.882202 -318` | `setpos -1148.745117 -1890.882202 -318; setang 0 136.000046 0` | — |
+| CT spawn 8 | `setpos -1112 -1568 -318` | `setpos -1112 -1568 -318; setang 0 181.000061 0` | — |
+| CT spawn 9 | `setpos -1096 -1497 -318` | `setpos -1096 -1497 -318; setang 0 209.000092 0` | — |
+| CT spawn 10 | `setpos -1087.226929 -1851.991333 -318` | `setpos -1087.226929 -1851.991333 -318; setang 0 164.000015 0` | — |
+| CT spawn 11 | `setpos -936 -1816 -318` | `setpos -936 -1816 -318; setang 0 27.499992 0` | — |
+| CT spawn 12 | `setpos -896 -1736 -318` | `setpos -896 -1736 -318; setang 0 325 0` | — |
+| CT spawn 13 | `setpos -888 -1888 -318` | `setpos -888 -1888 -318; setang 0 91.000023 0` | — |
+| CT spawn 14 | `setpos -817 -1712 -318` | `setpos -817 -1712 -318; setang 0 297.5 0` | — |
+| CT spawn 15 | `setpos -817 -1904 -318` | `setpos -817 -1904 -318; setang 0 118.999992 0` | — |
+
+<details>
+<summary>10 non-competitive positions</summary>
+
+| Spawn | setpos | setpos + setang | Priority | Enabled | Height |
+| --- | --- | --- | ---: | --- | --- |
+| T extra 1 | `setpos 1354 483 -142` | `setpos 1354 483 -142; setang 0 132 0` | 1 | Yes | Entity origin; drops to floor |
+| T extra 2 | `setpos 1354 684 -142` | `setpos 1354 684 -142; setang 0 302.5 0` | 1 | Yes | Entity origin; drops to floor |
+| T extra 3 | `setpos 1408 523 -142` | `setpos 1408 523 -142; setang 0 202.000046 0` | 1 | Yes | Entity origin; drops to floor |
+| T extra 4 | `setpos 1408 649 -142` | `setpos 1408 649 -142; setang 0 273.000092 0` | 1 | Yes | Entity origin; drops to floor |
+| T extra 5 | `setpos 1443 588 -142` | `setpos 1443 588 -142; setang 0 223.499969 0` | 1 | Yes | Entity origin; drops to floor |
+| T extra 6 | `setpos 1568.055298 545.109131 -142` | `setpos 1568.055298 545.109131 -142; setang 0 86.999977 0` | 1 | Yes | Entity origin; drops to floor |
+| T extra 7 | `setpos 1634.523315 535.209656 -142` | `setpos 1634.523315 535.209656 -142; setang 0 156.999969 0` | 1 | Yes | Entity origin; drops to floor |
+| T extra 8 | `setpos 1705.234009 556.422852 -142` | `setpos 1705.234009 556.422852 -142; setang 0 178.499954 0` | 1 | Yes | Entity origin; drops to floor |
+| T extra 9 | `setpos 1723.618774 624.305054 -142` | `setpos 1723.618774 624.305054 -142; setang 0 228.000031 0` | 1 | Yes | Entity origin; drops to floor |
+| T extra 10 | `setpos 1710.183716 687.23761 -142` | `setpos 1710.183716 687.23761 -142; setang 0 257.5 0` | 1 | Yes | Entity origin; drops to floor |
+
+</details>
+
+### Italy
+
+CSV: [all](csv/italy.csv), [competitive](csv/competitive/italy.csv), [extras](csv/non-competitive/italy.csv)
+
+![Italy numbered T and CT spawns](maps/italy.svg)
+
+20 competitive positions.
+
+| Spawn | setpos | setpos + setang | Page |
+| --- | --- | --- | --- |
+| T spawn 1 | `setpos 357 2162 16` | `setpos 357 2162 16; setang 0 222.000031 0` | — |
+| T spawn 2 | `setpos 317 2216 16` | `setpos 317 2216 16; setang 0 292.000122 0` | — |
+| T spawn 3 | `setpos 252 2251 16` | `setpos 252 2251 16; setang 0 313.5 0` | — |
+| T spawn 4 | `setpos 191 2217 16` | `setpos 191 2217 16; setang 0 3.000024 0` | — |
+| T spawn 5 | `setpos 156.000015 2162 16` | `setpos 156.000015 2162 16; setang 0 32.500027 0` | — |
+| CT spawn 1 | `setpos -810 -1544.270264 -216.181946` | `setpos -810 -1544.270264 -216.181946; setang 0 357.5 0` | — |
+| CT spawn 2 | `setpos -567.630981 -1585.260254 -218.044952` | `setpos -567.630981 -1585.260254 -218.044952; setang 0 269.000061 0` | — |
+| CT spawn 3 | `setpos -828.716003 -1624.680298 -216.181946` | `setpos -828.716003 -1624.680298 -216.181946; setang 0 25 0` | — |
+| CT spawn 4 | `setpos -649.362 -1640.270264 -218.044952` | `setpos -649.362 -1640.270264 -218.044952; setang 0 178.999939 0` | — |
+| CT spawn 5 | `setpos -514.143982 -1634.620239 -218.044952` | `setpos -514.143982 -1634.620239 -218.044952; setang 0 241 0` | — |
+| CT spawn 6 | `setpos -785.072021 -1699.330322 -218.044952` | `setpos -785.072021 -1699.330322 -218.044952; setang 0 87.5 0` | — |
+| CT spawn 7 | `setpos -698.718018 -1693.760254 -218.044952` | `setpos -698.718018 -1693.760254 -218.044952; setang 0 151 0` | — |
+| CT spawn 8 | `setpos -508.574005 -1720.970215 -218.044952` | `setpos -508.574005 -1720.970215 -218.044952; setang 0 177.499893 0` | — |
+| CT spawn 9 | `setpos -663.630981 -1751.540283 -218.044952` | `setpos -663.630981 -1751.540283 -218.044952; setang 0 87.5 0` | — |
+| CT spawn 10 | `setpos -583.215027 -1770.250244 -218.044952` | `setpos -583.215027 -1770.250244 -218.044952; setang 0 115.000015 0` | — |
+| CT spawn 11 | `setpos -760 -1816.900269 -218.044952` | `setpos -760 -1816.900269 -218.044952; setang 0 27.499996 0` | — |
+| CT spawn 12 | `setpos -568 -1816.900269 -218.044952` | `setpos -568 -1816.900269 -218.044952; setang 0 209.000092 0` | — |
+| CT spawn 13 | `setpos -736 -1895.900269 -218.044952` | `setpos -736 -1895.900269 -218.044952; setang 0 54.999989 0` | — |
+| CT spawn 14 | `setpos -584 -1887.900269 -218.044952` | `setpos -584 -1887.900269 -218.044952; setang 0 181.000061 0` | — |
+| CT spawn 15 | `setpos -656 -1935.900269 -218.044952` | `setpos -656 -1935.900269 -218.044952; setang 0 117.5 0` | — |
+
+<details>
+<summary>10 non-competitive positions</summary>
+
+| Spawn | setpos | setpos + setang | Priority | Enabled | Height |
+| --- | --- | --- | ---: | --- | --- |
+| T extra 1 | `setpos 436.978607 2094.046875 16` | `setpos 436.978607 2094.046875 16; setang 0 271.000031 0` | 1 | Yes | Entity origin; drops to floor |
+| T extra 2 | `setpos 369.981934 2099.285645 16` | `setpos 369.981934 2099.285645 16; setang 0 341.000031 0` | 1 | Yes | Entity origin; drops to floor |
+| T extra 3 | `setpos 305.110748 1942.350342 16` | `setpos 305.110748 1942.350342 16; setang 0 81.500008 0` | 1 | Yes | Entity origin; drops to floor |
+| T extra 4 | `setpos 300.923248 2073.19165 16` | `setpos 300.923248 2073.19165 16; setang 0 2.499984 0` | 1 | Yes | Entity origin; drops to floor |
+| T extra 5 | `setpos 287.318481 2004.192383 16` | `setpos 287.318481 2004.192383 16; setang 0 52.000038 0` | 1 | Yes | Entity origin; drops to floor |
+| T extra 6 | `setpos 221.428207 1999.172485 16` | `setpos 221.428207 1999.172485 16; setang 0 232.000031 0` | 1 | Yes | Entity origin; drops to floor |
+| T extra 7 | `setpos 219.23909 2072.964111 16` | `setpos 219.23909 2072.964111 16; setang 0 253.499969 0` | 1 | Yes | Entity origin; drops to floor |
+| T extra 8 | `setpos 194.662842 1937.531494 16` | `setpos 194.662842 1937.531494 16; setang 0 161.999954 0` | 1 | Yes | Entity origin; drops to floor |
+| T extra 9 | `setpos 158.428207 2108.291748 16` | `setpos 158.428207 2108.291748 16; setang 0 303.000031 0` | 1 | Yes | Entity origin; drops to floor |
+| T extra 10 | `setpos 94.162827 2111.602539 16` | `setpos 94.162827 2111.602539 16; setang 0 332.500031 0` | 1 | Yes | Entity origin; drops to floor |
+
+</details>
+
+### Vertigo
+
+CSV: [all](csv/vertigo.csv), [competitive](csv/competitive/vertigo.csv), [extras](csv/non-competitive/vertigo.csv)
+
+10 competitive positions.
+
+| Spawn | setpos | setpos + setang | Page |
+| --- | --- | --- | --- |
+| T spawn 1 | `setpos -1502.571777 -1360.827515 11505` | `setpos -1502.571777 -1360.827515 11505; setang 0 171.999939 0` | — |
+| T spawn 2 | `setpos -1468.837158 -1194.397461 11505` | `setpos -1468.837158 -1194.397461 11505; setang 0 272.5 0` | — |
+| T spawn 3 | `setpos -1439.760864 -1322.035889 11505` | `setpos -1439.760864 -1322.035889 11505; setang 0 193.500031 0` | — |
+| T spawn 4 | `setpos -1439.571777 -1251.708374 11505` | `setpos -1439.571777 -1251.708374 11505; setang 0 243.000031 0` | — |
+| T spawn 5 | `setpos -1411.314453 -1130.31311 11505` | `setpos -1411.314453 -1130.31311 11505; setang 0 317.5 0` | — |
+| CT spawn 1 | `setpos -1189.339722 862.16864 11789` | `setpos -1189.339722 862.16864 11789; setang 0 9.499999 0` | — |
+| CT spawn 2 | `setpos -1126.576172 925.892456 11789` | `setpos -1126.576172 925.892456 11789; setang 0 307.000061 0` | — |
+| CT spawn 3 | `setpos -1044.026245 924.305481 11789` | `setpos -1044.026245 924.305481 11789; setang 0 279.5 0` | — |
+| CT spawn 4 | `setpos -929.631409 918.638428 11789` | `setpos -929.631409 918.638428 11789; setang 0 329.000031 0` | — |
+| CT spawn 5 | `setpos -860.143616 940.282043 11789` | `setpos -860.143616 940.282043 11789; setang 0 301.000031 0` | — |
+
+<details>
+<summary>20 non-competitive positions</summary>
+
+| Spawn | setpos | setpos + setang | Priority | Enabled | Height |
+| --- | --- | --- | ---: | --- | --- |
+| T extra 1 | `setpos -1332.035889 -1453.239136 11505` | `setpos -1332.035889 -1453.239136 11505; setang 0 163.499985 0` | 1 | Yes | Entity origin; drops to floor |
+| T extra 2 | `setpos -1405.827515 -1455.428223 11505` | `setpos -1405.827515 -1455.428223 11505; setang 0 142 0` | 1 | Yes | Entity origin; drops to floor |
+| T extra 3 | `setpos -1467.468506 -1428.662842 11505` | `setpos -1467.468506 -1428.662842 11505; setang 0 72.000008 0` | 1 | Yes | Entity origin; drops to floor |
+| T extra 4 | `setpos -1296.708374 -1392.428223 11505` | `setpos -1296.708374 -1392.428223 11505; setang 0 213 0` | 1 | Yes | Entity origin; drops to floor |
+| T extra 5 | `setpos -1569.337158 -1368.468506 11505` | `setpos -1569.337158 -1368.468506 11505; setang 0 102 0` | 1 | Yes | Entity origin; drops to floor |
+| T extra 6 | `setpos -1293.397461 -1328.162842 11505` | `setpos -1293.397461 -1328.162842 11505; setang 0 242.5 0` | 1 | Yes | Entity origin; drops to floor |
+| T extra 7 | `setpos -1359.29187 -1324.464233 11505` | `setpos -1359.29187 -1324.464233 11505; setang 0 146.999985 0` | 1 | Yes | Entity origin; drops to floor |
+| T extra 8 | `setpos -1317.484619 -1271.850952 11505` | `setpos -1317.484619 -1271.850952 11505; setang 0 217.000046 0` | 1 | Yes | Entity origin; drops to floor |
+| T extra 9 | `setpos -1300.500488 -1200.00708 11505` | `setpos -1300.500488 -1200.00708 11505; setang 0 238.499969 0` | 1 | Yes | Entity origin; drops to floor |
+| T extra 10 | `setpos -1350.095825 -1150.144287 11505` | `setpos -1350.095825 -1150.144287 11505; setang 0 288.000061 0` | 1 | Yes | Entity origin; drops to floor |
+| CT extra 1 | `setpos -782.574402 901.928223 11789` | `setpos -782.574402 901.928223 11789; setang 0 237.500031 0` | 1 | Yes | Entity origin; drops to floor |
+| CT extra 2 | `setpos -777.215393 812.646179 11789` | `setpos -777.215393 812.646179 11789; setang 0 174.999893 0` | 1 | Yes | Entity origin; drops to floor |
+| CT extra 3 | `setpos -833.631409 752.361572 11789` | `setpos -833.631409 752.361572 11789; setang 0 147.499969 0` | 1 | Yes | Entity origin; drops to floor |
+| CT extra 4 | `setpos -903.643921 779.095886 11789` | `setpos -903.643921 779.095886 11789; setang 0 199 0` | 1 | Yes | Entity origin; drops to floor |
+| CT extra 5 | `setpos -944.853882 858.47937 11789` | `setpos -944.853882 858.47937 11789; setang 0 261.5 0` | 1 | Yes | Entity origin; drops to floor |
+| CT extra 6 | `setpos -930.662537 701.07666 11789` | `setpos -930.662537 701.07666 11789; setang 0 171.499954 0` | 1 | Yes | Entity origin; drops to floor |
+| CT extra 7 | `setpos -1031.316772 861.967102 11789` | `setpos -1031.316772 861.967102 11789; setang 0 325 0` | 1 | Yes | Entity origin; drops to floor |
+| CT extra 8 | `setpos -1085.993774 813.931458 11789` | `setpos -1085.993774 813.931458 11789; setang 0 353 0` | 1 | Yes | Entity origin; drops to floor |
+| CT extra 9 | `setpos -1103.357544 741.702637 11789` | `setpos -1103.357544 741.702637 11789; setang 0 101 0` | 1 | Yes | Entity origin; drops to floor |
+| CT extra 10 | `setpos -1165.938232 778.859741 11789` | `setpos -1165.938232 778.859741 11789; setang 0 73.000023 0` | 1 | Yes | Entity origin; drops to floor |
+
+</details>
 <!-- /generated:maps -->
 
 ## Data
@@ -404,18 +718,20 @@ The CSV folders preserve the existing all-spawns paths and let you choose a subs
 | `setposSetang` | Position and facing command. |
 | `url` | Published competitive spawn page, or `null`; extras have no numbered site page. |
 
-Positions come from player feet observed in 5v5 demos, published lineup commands, and map entity origins. Twelve Cache extras match feet measurements in the older observed registry by side and x/y; their heights are retained. Unmeasured entity heights are never replaced with guessed floor heights. Angles for extras come directly from the entity's full pitch/yaw/roll and have status `map-entity`.
+Positions come from player feet observed in 5v5 demos, published lineup commands, and map entity origins. Twelve Cache extras match feet measurements in the older observed registry by side and x/y; their heights are retained. Feet on Cobblestone, Overpass and Train were measured in demos too. We have no demos of Office, Italy and Vertigo, so those three only have entity heights. Unmeasured entity heights are never replaced with guessed floor heights. Angles for extras come directly from the entity's full pitch/yaw/roll and have status `map-entity`.
 
 ### Priority and modes
 
-The installed-map audit (Steam build 25947352, 2026-10-15) selects competitive entities by side: enabled only, ascending priority tiers until at least five positions fit, retaining the whole final tier. Every competitive entity here is priority 0. This is a pool of possible positions, not a claim that every position is occupied in each 5v5 round.
+The audit of the game's map files (Steam build 25947352, 2026-10-15; the six maps added since and a recheck of the others: depot manifest 2937179926468589707, 2026-12-30) selects competitive entities by side: enabled only, ascending priority tiers until at least five positions fit, retaining the whole final tier. Every competitive entity here is priority 0. This is a pool of possible positions, not a claim that every position is occupied in each 5v5 round.
 
-The enabled extras are lower-preference tiers: priority 1 on all seven maps, plus priority 2 for Ancient CT. They provide capacity beyond the five-player pool, relevant to larger lobbies such as Casual. The evidence establishes their priority and enabled state; it does not contain Casual runtime samples or verify a particular mode's player limit.
+The enabled extras are lower-preference tiers: priority 1 on every map, plus priority 2 for Ancient CT. They provide capacity beyond the five-player pool, relevant to larger lobbies such as Casual. The evidence establishes their priority and enabled state; it does not contain Casual runtime samples or verify a particular mode's player limit.
 
-Inferno and Nuke also each contain eight initially disabled priority-0 entities named `[PR#]spawnpoints.2v2`. We include them as extras and keep their group and enabled state explicit. The map-authored name identifies a 2v2 group; these are not enabled overflow positions, and the audit does not establish current Wingman availability. Commands can still TP to their coordinates on a practice server.
+On Office and Italy the whole CT team has one tier, so all 15 CT spawns count as competitive.
+
+Inferno, Nuke, Cobblestone and Overpass also each contain eight initially disabled priority-0 entities named `[PR#]spawnpoints.2v2`. We include them as extras and keep their group and enabled state explicit. The map-authored name identifies a 2v2 group; these are not enabled overflow positions, and the audit does not establish current Wingman availability. Commands can still TP to their coordinates on a practice server.
 
 <!-- generated:coverage -->
-231 entities: 100 competitive and 131 non-competitive (16 disabled 2v2 entities). 97 directions were checked against the first tick after spawning in pro demos; 134 use authored map angles. 112 positions have measured feet heights; 119 use entity origins and drop to the floor.
+433 entities: 190 competitive and 243 non-competitive (32 disabled 2v2 entities). 97 directions were checked against the first tick after spawning in pro demos; 336 use authored map angles. 152 positions have measured feet heights; 281 use entity origins and drop to the floor.
 <!-- /generated:coverage -->
 
 ## Numbering
@@ -423,6 +739,7 @@ Inferno and Nuke also each contain eight initially disabled priority-0 entities 
 Each side starts at 1 and follows [setpos.gg](https://setpos.gg).
 Face the team's general exit: count left to right across a wide spawn, or front to back through a deep one.
 Ties go front first across, left first back. All diagrams are north-up.
+Overpass, Train, Vertigo and Cobblestone keep the numbers of our practice maps, which count west to east.
 Competitive labels are unchanged. Extras form a separate group per side, starting at `T extra 1` / `CT extra 1`, using that same spatial convention and the competitive team's exit heading. Enabled and disabled extras share this sequence; separate diagram panels keep distant 2v2 groups readable.
 
 ## Credit
