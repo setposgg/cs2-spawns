@@ -647,6 +647,8 @@ CSV: [all](csv/italy.csv), [competitive](csv/competitive/italy.csv), [extras](cs
 
 CSV: [all](csv/vertigo.csv), [competitive](csv/competitive/vertigo.csv), [extras](csv/non-competitive/vertigo.csv)
 
+![Vertigo numbered T and CT spawns](maps/vertigo.svg)
+
 10 competitive positions.
 
 | Spawn | setpos | setpos + setang | Page |
